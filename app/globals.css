@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #efede6;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(28, 31, 38, 0.04) 1px,
+    transparent 1px
+  );
+  background-size: 100% 2.25rem;
+}
+
+/* keep the ledger lines from fighting with focus rings */
+*:focus-visible {
+  outline: 2px solid #5b8c7b;
+  outline-offset: 2px;
+}
+
+::selection {
+  background-color: #c9a24b;
+  color: #1c1f26;
+}
